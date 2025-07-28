@@ -40,6 +40,7 @@ def main():
         print("Leyendo JSON desde la entrada estándar (stdin)...")
         # json.load puede leer directamente de un stream como sys.stdin
         data = json.load(sys.stdin)
+        data=data.get("request_recieved", {})
 
         supplier_id = data.get("SupplierId")
         if not supplier_id:
