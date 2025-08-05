@@ -4,7 +4,6 @@ import io
 from abc import ABC, abstractmethod
 from typing import List, Optional
 from dataclasses import dataclass
-from docx2pdf import convert
 import tempfile
 import os
 
@@ -48,28 +47,9 @@ class WordReader(FileReader):
     Lector para archivos DOCX. Convierte el DOCX a PDF en memoria y luego lo procesa.
     NOTA: Requiere que LibreOffice esté instalado en el sistema/contenedor.
     """
-    def read(self, file_bytes: bytes, dpi: int) -> List[DocumentPage]:
+    def read(self, file_bytes: bytes, dpi: int):
         print("Procesando archivo DOCX. Iniciando conversión a PDF...")
-        with tempfile.TemporaryDirectory() as temp_dir:
-            docx_path = os.path.join(temp_dir, "input.docx")
-            pdf_path = os.path.join(temp_dir, "output.pdf")
-            
-            with open(docx_path, "wb") as f:
-                f.write(file_bytes)
-            
-            # Realiza la conversión
-            convert(docx_path, pdf_path)
-            
-            if not os.path.exists(pdf_path):
-                raise RuntimeError("Falló la conversión de DOCX a PDF. Asegúrate que LibreOffice está instalado.")
-            
-            with open(pdf_path, "rb") as f:
-                pdf_bytes = f.read()
-
-        print("Conversión a PDF exitosa. Procesando el PDF resultante...")
-        # Reutilizamos la lógica del PDFReader (Composición)
-        pdf_reader = PDFReader()
-        return pdf_reader.read(pdf_bytes, dpi)
+        
 
 
 class FileReaderFactory:

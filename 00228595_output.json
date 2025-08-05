@@ -1,5 +1,5 @@
 {"request_recieved": {    
-        "SupplierId": "002285",
+        "SupplierId": "00073574",
         "Network": [
             "BDPC - Petroperu"
         ],
@@ -6461,14 +6461,100 @@
         "Documents": [
             {
                 "DocumentId": "b586ea89-afd4-49b0-9a61-7e919d4a7141",
-                "DocumentName": "EEFF 2023.pdf",
+                "DocumentName": "Sustainable Procurement Policy (3).pdf",
                 "Identifier": "55/47/116"
             },
             {
                 "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
-                "DocumentName": "EEFF 2022.pdf",
+                "DocumentName": "Sustainable Procurement Policy (1).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Cyber Essentials 08042024.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "SOS VERIFICATION OF INSURANCE 2024-25 (1).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "SOS VERIFICATION OF INSURANCE 2024-25.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "31-10-23 - Final End of Year Accounts.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "SOS Annual Accounts to 31.10.2022.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "SOS Annual Accounts to 31.10.2021.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Equal Opportunities Policy (2).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Risk Management Policy (1).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Tax Evasion Policy (3).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Modern Slavery Policy (2).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Anti Bribery & Corruption Policy (2).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Environment Policy (3).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "22-03-2028 ISO 9001 Certificate (1).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Drugs and Alcohol Policy (2).pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Fitness for Work Policy.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Certificate of Incorporation 31.10.2013.pdf",
+                "Identifier": "55/47/116"
+            },
+            {
+                "DocumentId": "5716b03c-3d9d-4da1-bbdb-6b8d4f6d3f21",
+                "DocumentName": "Energy Policy Management.pdf",
                 "Identifier": "55/47/116"
             }
-        ]
+        ],
+        "BatchId": "random_batch_id"
     }
 }

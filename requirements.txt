@@ -5,8 +5,8 @@ google-cloud-storage
 # Procesamiento de archivos
 PyMuPDF           # Para leer PDFs
 python-docx       # Para leer .docx
-docx2pdf          # Para convertir .docx a .pdf (requiere LibreOffice en el contenedor)
-Pillow            # Dependencia para manejo de imágenes
+Pillow            # Para manejo de imágenes
+docx2pdf          # Para convertir .docx a .pdf (simple y directo)
 
 # Base de datos vectorial
 qdrant-client

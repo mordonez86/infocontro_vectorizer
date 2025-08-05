@@ -77,12 +77,12 @@ class DocumentProcessor:
                 print(f"  Página {page.page_number}: Vectorizando contenido...")
                 vector = self.ai_service.get_embedding(markdown_content)
                 
-                # 6. Preparar el payload completo con metadatos.
+                # 6. Preparar el payload completo con metadatos organizados.
                 full_payload = {
                     "source_file": gcs_uri,
                     "page": page.page_number,
-                    "content": markdown_content,
-                    **extra_payload
+                    "content": markdown_content
+                    
                 }
 
                 # 7. Crear el objeto PointStruct para Qdrant.
