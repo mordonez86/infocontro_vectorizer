@@ -62,7 +62,7 @@ def upload_pdf_file(pdf_path):
     "Documents": [
       {{
         "DocumentId": "pdf-test-001",
-        "BlobUrl": "{blob_url}",
+        "DocumentUrl": "{blob_url}",
         "DocumentName": "{blob_name}",
         "Identifier": "PDF/TEST/001"
       }}

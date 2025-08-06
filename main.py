@@ -31,9 +31,9 @@ def validate_input_data(data: dict) -> bool:
         if "DocumentName" not in doc:
             raise ValueError(f"Documento {i} debe tener 'DocumentName'")
         
-        # Nuevo: Verificar que tenga BlobUrl O que use el formato legacy
-        if "BlobUrl" not in doc and not doc.get("DocumentName"):
-            raise ValueError(f"Documento {i} debe tener 'BlobUrl' o 'DocumentName' para legacy GCS")
+        # Nuevo: Verificar que tenga DocumentUrl O que use el formato legacy
+        if "DocumentUrl" not in doc and not doc.get("DocumentName"):
+            raise ValueError(f"Documento {i} debe tener 'DocumentUrl' o 'DocumentName' para legacy GCS")
     
     return True
 
@@ -96,9 +96,9 @@ def main():
                 }
 
                 # Determinar la URI del archivo
-                if "BlobUrl" in doc:
+                if "DocumentUrl" in doc:
                     # Nuevo formato: Azure Blob Storage URL
-                    file_uri = doc["BlobUrl"]
+                    file_uri = doc["DocumentUrl"]
                     logger.info(f"Usando Azure Blob URL: {file_uri}")
                 else:
                     # Formato legacy: GCS
