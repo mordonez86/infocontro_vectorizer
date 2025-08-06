@@ -2,14 +2,18 @@
 google-cloud-aiplatform
 google-cloud-storage
 
+# Azure Blob Storage - NUEVO
+azure-storage-blob
+azure-identity
+
 # Procesamiento de archivos
-PyMuPDF           # Para leer PDFs
-python-docx       # Para leer .docx
-Pillow            # Para manejo de imágenes
-docx2pdf          # Para convertir .docx a .pdf (simple y directo)
+PyMuPDF           
+python-docx       
+Pillow            
 
 # Base de datos vectorial
 qdrant-client
 
 # Utilidades
-python-dotenv     # Para cargar variables de entorno (buenas prácticas para secrets)
+python-dotenv
+requests
